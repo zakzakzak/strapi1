@@ -1,0 +1,17 @@
+body {
+  font-family: system-ui, sans-serif;
+  background: #f5f7fa;
+  padding: 40px;
+}
+
+h1 {
+  margin-bottom: 20px;
+}
+
+.article {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+  box-shadow: 0 2px 6px rgba(0,0,0,.08);
+}

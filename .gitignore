@@ -1,0 +1,16 @@
+# Dependencies
+node_modules/
+
+# Build & cache
+.cache/
+build/
+
+# Environment variables
+.env
+
+# Logs
+*.log
+logs/
+
+# OS
+.DS_Store
